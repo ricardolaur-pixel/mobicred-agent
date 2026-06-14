@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: mobicred-agent
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: SOMA_CLIENT_ID
+        sync: false
+      - key: SOMA_CLIENT_SECRET
+        sync: false
+      - key: DATACRAZY_TOKEN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: MOBICRED_CNPJ
+        sync: false
